@@ -1,0 +1,45 @@
+Package: conn3x-ui
+Architecture: amd64
+Version: 0.11.0
+Priority: optional
+Maintainer: The Conn3x Authors <security@conn3x.org>
+Installed-Size: 19417
+Filename: pool/main/c/conn3x-ui/conn3x-ui_0.11.0_amd64.deb
+Size: 7780538
+MD5sum: 1a0f25941ad2136956949d9e8c8da52a
+SHA1: c1764825dd4f6b1264556ca63b9d53929473bc92
+SHA256: 2fb720b8888fe6a4de8cc75e34684718fece97bab973e119a592227e38a9b855
+SHA512: 06f64e4b91562f8ea369544a93a1f2e224ca7ef23bc28c2963709ebf73aba2e5adebee6b712953e23f5aed57cf7ae43f51548bfab10df7969c2af74910d142e0
+Homepage: https://conn3x.org
+Description: A web UI for Conn3x. Plan from the browser, apply exactly that plan.
+
+Package: conn3x
+Architecture: amd64
+Version: 0.59.0
+Priority: optional
+Maintainer: The Conn3x Authors <security@conn3x.org>
+Installed-Size: 120737
+Filename: pool/main/c/conn3x/conn3x_0.59.0_amd64.deb
+Size: 40844918
+MD5sum: 62eba1e4a8f3b980f16c69582ceeca7a
+SHA1: f3b5c0675e3e2491ae244b7a2fb3728aee3bda8f
+SHA256: 3cd50cb91bb106943a96d2b028717b608d66755783aa42db7476057e7f3e5ca6
+SHA512: 619dd4d46ba59804ebd5acd76c27aaf75378da235bde6420737a2c452d3e368ffa9aa65a706c3e4d7db8b68e24691fc08b004878b7c80273281b70d991aae6f4
+Homepage: https://conn3x.org
+Description: One plan for your cloud and the servers it creates.
+
+Package: conn3x
+Architecture: amd64
+Version: 0.60.0
+Priority: optional
+Maintainer: The Conn3x Authors <security@conn3x.org>
+Installed-Size: 120809
+Filename: pool/main/c/conn3x/conn3x_0.60.0_amd64.deb
+Size: 40874594
+MD5sum: b607e2872eb5062950b6bf9edf001353
+SHA1: 103ff953bb56cce5e5c2baf7538c1d0fb9fcbd59
+SHA256: 324d8a3bf065e6b3c20aeb810a72e4ef5ab5cae9f87b67d9b12b412dd2e2baaa
+SHA512: a5eaaba58b6e7930ab6a9274a74b7d082a6ce624b97f6ec0b5cc6d9e30af999b68b24328a0a27cc7e457f99d3155232dcc58a12fd76b9bf85523d1d06607d9d9
+Homepage: https://conn3x.org
+Description: One plan for your cloud and the servers it creates.
+
